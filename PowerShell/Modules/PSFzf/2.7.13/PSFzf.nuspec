@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/10/nuspec.xsd">
+  <metadata>
+    <id>PSFzf</id>
+    <version>2.7.13-alpha</version>
+    <authors>Michael Kelley</authors>
+    <owners>Unknown</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>A thin wrapper around Fzf (https://github.com/junegunn/fzf).  If PSReadline is loaded, this wrapper registers Fzf with the keyboard chord Ctrl+t.</description>
+    <releaseNotes></releaseNotes>
+    <copyright>(c) 2020. All rights reserved.</copyright>
+    <tags>PSModule PSIncludes_Function PSFunction_Enable-PsFzfAliases PSFunction_Invoke-FzfPsReadlineHandlerProvider PSFunction_Invoke-FzfPsReadlineHandlerHistory PSFunction_Invoke-FzfPsReadlineHandlerSetLocation PSFunction_Invoke-FzfPsReadlineHandlerHistoryArgs PSFunction_Invoke-FuzzyEdit PSFunction_Invoke-FuzzyFasd PSFunction_Invoke-FuzzyGitStatus PSFunction_Invoke-FuzzyHistory PSFunction_Invoke-FuzzyKillProcess PSFunction_Invoke-FuzzyScoop PSFunction_Invoke-FuzzySetLocation PSFunction_Invoke-FuzzyZLocation PSFunction_Invoke-Fzf PSFunction_Invoke-FzfTabCompletion PSFunction_Invoke-PsFzfGitBranches PSFunction_Invoke-PsFzfGitFiles PSFunction_Invoke-PsFzfGitHashes PSFunction_Invoke-PsFzfGitStashes PSFunction_Invoke-PsFzfGitTags PSFunction_Invoke-PsFzfRipgrep PSFunction_Set-LocationFuzzyEverything PSFunction_Set-PsFzfOption PSCommand_Enable-PsFzfAliases PSCommand_Invoke-FzfPsReadlineHandlerProvider PSCommand_Invoke-FzfPsReadlineHandlerHistory PSCommand_Invoke-FzfPsReadlineHandlerSetLocation PSCommand_Invoke-FzfPsReadlineHandlerHistoryArgs PSCommand_Invoke-FuzzyEdit PSCommand_Invoke-FuzzyFasd PSCommand_Invoke-FuzzyGitStatus PSCommand_Invoke-FuzzyHistory PSCommand_Invoke-FuzzyKillProcess PSCommand_Invoke-FuzzyScoop PSCommand_Invoke-FuzzySetLocation PSCommand_Invoke-FuzzyZLocation PSCommand_Invoke-Fzf PSCommand_Invoke-FzfTabCompletion PSCommand_Invoke-PsFzfGitBranches PSCommand_Invoke-PsFzfGitFiles PSCommand_Invoke-PsFzfGitHashes PSCommand_Invoke-PsFzfGitStashes PSCommand_Invoke-PsFzfGitTags PSCommand_Invoke-PsFzfRipgrep PSCommand_Set-LocationFuzzyEverything PSCommand_Set-PsFzfOption</tags>
+  </metadata>
+</package>
